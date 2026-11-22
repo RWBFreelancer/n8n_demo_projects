@@ -1,5 +1,7 @@
 # n8n Demo Projects
 
+Live copy: `C:\Projects\n8n_demo_projects`, branch `master` (checked 2026-11-23). There is no other copy of this repo on this PC.
+
 n8n demo workflows for client job applications (automation specialist).
 
 ## Always
