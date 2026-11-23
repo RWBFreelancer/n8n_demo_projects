@@ -1,6 +1,11 @@
 # n8n Demo Projects
 
-Live copy: `C:\Projects\n8n_demo_projects`, branch `master` (checked 2026-11-23). There is no other copy of this repo on this PC.
+## Sources (checked 2026-11-24)
+
+- **Live:** `C:\Projects\n8n_demo_projects`, branch `master`. No other copy on this PC.
+- **Runs today:** `docs/` (shared rules) and `projects/<client-slug>/` (README, workflows, prompts, `build.py`).
+- **Frozen:** `projects/<client-slug>/workflows/` hold exported workflow JSON copies only.
+- **Rule:** see `C:\Projects\AGENTS.md`, "Sources". New copy, branch or frozen file: add it to `~/.claude/old-copies.json` and to this block in the same step.
 
 n8n demo workflows for client job applications (automation specialist).
 
