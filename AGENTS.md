@@ -9,11 +9,29 @@
 
 n8n demo workflows for client job applications (automation specialist).
 
+## Git rules (standard)
+
+Set by Rey on 2026-11-28. The same block is in every repo under `C:\Projects`.
+Change it in all repos at once, never in one repo only.
+
+- Repo type: code
+- Deploy branch: none
+
+1. Run `git pull --rebase` before you start.
+2. Commit when a change is done. Write a short, plain message that says what changed.
+3. Push:
+   - **notes** repo: push after each commit.
+   - **code** repo: push after each commit. Before you push to the deploy branch, ask Rey.
+   - **client-data** repo: commit and push only when Rey asks. When you finish, say what changed and stop.
+4. Never force push. Never rewrite commits that are already pushed. On a conflict, stop and tell Rey.
+5. Never commit secrets (`.env`, keys, tokens) or a file over 50 MB. Large files go to Google Drive.
+6. To save and upload by hand, run `sync.bat`.
+
 ## Always
 - Never print, commit, or hardcode a secret. Keys live in `.env` only. Missing key: ask me.
 - Check the app's current official docs before you build or debug. No deprecated nodes or API calls.
 - Report in ASD-STE100 plain English.
-- Commit when a change is done.
+- Commit and push as "Git rules (standard)" above says.
 
 ## Read when needed
 | Task | File |
@@ -34,3 +52,9 @@ n8n demo workflows for client job applications (automation specialist).
   - `workflows/` — exported workflow JSON (no secrets)
   - `build.py` — optional script that builds the workflow JSON
 - Example: `projects/antonio-ferraz/`.
+
+<!-- client-comms-rules:start -->
+## Client communication rules
+Follow these rules for every message, reply, brief or summary written for Rey or for a client.
+@client-comms-rules.md
+<!-- client-comms-rules:end -->
